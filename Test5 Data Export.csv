@@ -1,0 +1,21 @@
+Row,what_is_your_current_age_select_one,what_is_your_total_approximate_annual_household_income_before_taxes _select_one,which_of_the_following_best_describes_your_current_status_select_one,how_many_children_live_in_your_household_fulltime _select_one,economic_status_do_not_alter,States
+1,25-39,"$100,001-$150,000 per year",Married (1st marriage) or 1st domestic partnership,One,Upwardly Mobile,IL
+2,55-64,"$150,001-$200,000 per year",Remarried or subsequent domestic partnership,"None, but we’re currently expecting",Highly Affluent,AZ
+3,40-54,"$75,001-$100,000 per year",Divorced,Two,Stable But Stagnant,OH
+4,65-74,"$40,000 - $50,000 per year","Single, never married",Five or more,Limited Capacity,FL
+5,18-24,"Under $40,000 per year","Single, never married",Three,Upwardly Mobile,CA
+6,65-74,"$200,001-$250,000 per year",Divorced,One,Limited Capacity,
+7,25-39,"$250,000-$400,000 per year",Married (1st marriage) or 1st domestic partnership,One,Upwardly Mobile,
+8,65-74,"$200,001-$250,000 per year",Remarried or subsequent domestic partnership,Two,Limited Capacity,
+9,55-64,"$150,001-$200,000 per year","Single, never married",Three,Highly Affluent,
+10,25-39,"$250,000-$400,000 per year",Married (1st marriage) or 1st domestic partnership,Three,Upwardly Mobile,
+11,65-74,"$150,001-$200,000 per year",Remarried or subsequent domestic partnership,One,Limited Capacity,
+12,25-39,"$200,001-$250,000 per year","Single, never married",Two,Upwardly Mobile,
+13,65-74,"$200,001-$250,000 per year",Married (1st marriage) or 1st domestic partnership,Two,Limited Capacity,
+14,55-64,"$150,001-$200,000 per year","Single, never married",Three,Highly Affluent,
+15,25-39,"$200,001-$250,000 per year","Single, never married",Two,Upwardly Mobile,
+16,65-74,"$250,000-$400,000 per year",Married (1st marriage) or 1st domestic partnership,One,Limited Capacity,
+17,55-64,"$150,001-$200,000 per year",Divorced,Three,Highly Affluent,
+18,65-74,"$150,001-$200,000 per year",Divorced,Two,Limited Capacity,
+19,40-54,"$200,001-$250,000 per year",Remarried or subsequent domestic partnership,Three,Stable But Stagnant,
+20,40-54,"$200,001-$250,000 per year",Remarried or subsequent domestic partnership,One,Stable But Stagnant,

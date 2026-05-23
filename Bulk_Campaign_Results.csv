@@ -1,0 +1,1892 @@
+Name,What is your current age? Select one,What is your total approximate annual household income before taxes? Select one,How many children live in your household full-time? Select one,Which of the following best describes your current status? Select one,State,TCP Categorization Question **DO NOT ALTER**${custom18} - Lifestage${custom19} - Economic Status${custom20} - Family Category,Builder Name,Community,Division,Builder_Choice_1,Builder_Choice_2,Builder_Choice_3,MATCHED_COMMUNITIES,GENERATED_EMAIL,FINAL_HTML_EMAIL
+Olivia P . Davis,25-39,"$75,001-$100,000 per year",Two,Married (1st marriage) or 1st domestic partnership,TX,Stable But Stagnant Young Family,Maronda,Palm Bay,Challenger - Colorado Springs,Maronda,Hayden Homes,Challenger Homes,"{'predicted_community': 'Palm Bay', 'predicted_builder': 'maronda', 'available_communities': [{'community_name': 'Dundee Area Communities', 'address': 'FL', 'state': 'FL', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/fl/dundee/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style swimming pool with expansive sundeck and shaded cabana', ""Children's splash pad and adventure playground"", 'Community clubhouse with gathering areas and event space', 'Miles of scenic walking and biking trails', 'Lush tropical landscaping throughout the community', 'Pet-friendly park or dog run area'], 'schools': [{'name': 'Dundee Elementary Academy', 'type': 'Elementary', 'rating': '6/10'}, {'name': 'Dundee Ridge Middle School', 'type': 'Middle', 'rating': '5/10'}, {'name': 'Lake Region High School', 'type': 'High School', 'rating': '6/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Living', 'Outdoor Enthusiast', 'Commuter-Friendly (to Orlando/Lakeland)', 'Quiet & Relaxed Pace']}, {'community_name': 'Jefferson Estates', 'address': 'Jefferson Hills, PA', 'state': 'PA', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/pa/west/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Curated community green spaces', 'Paved walking paths throughout the development', ""Children's tot lot playground"", 'Professionally designed streetscapes with mature landscaping', 'Underground utility infrastructure for a clean aesthetic'], 'schools': [{'name': 'Gill Hall Elementary School', 'type': 'Elementary', 'rating': '8/10'}, {'name': 'Thomas Jefferson High School', 'type': 'High School', 'rating': '8/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Living', 'Commuter-Friendly', 'Outdoor-Oriented']}, {'community_name': 'Mars Area Communities', 'address': 'PA', 'state': 'PA', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/pa/mars/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style zero-entry pool with sun deck', 'Private resident clubhouse with catering kitchen and social lounge', 'State-of-the-art fitness center with yoga studio', 'Miles of scenic walking and biking trails', ""Dedicated children's tot lots and expansive green common areas""], 'schools': [{'name': 'Mars Area Elementary School', 'type': 'Elementary', 'rating': '9/10'}, {'name': 'Mars Area High School', 'type': 'High School', 'rating': '9/10'}], 'lifestyle_tags': ['Family-Friendly', 'Excellent School District', 'Suburban Living', 'Active Outdoor Lifestyle', 'Commuter Access to Pittsburgh']}], 'total_found': 3, 'national_fallback': True}","Subject: Exciting Home Options Available for You, Olivia P . Davis!
+
+Dear Olivia P . Davis,
+
+I hope this message finds you well! Based on your profile as a Stable But Stagnant Young Family, I wanted to reach out with some exciting news.
+
+We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.
+
+Currently Available from maronda:
+1. FL
+2. Jefferson Hills, PA
+3. PA
+
+I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.
+
+Would you be available this week or next for a visit? I'm flexible and can work around your schedule.
+
+Looking forward to hearing from you!
+
+Best regards,
+Your Real Estate Team
+
+---
+To unsubscribe from these emails, please reply with ""UNSUBSCRIBE"" or contact us directly.","
+<!DOCTYPE html>
+<html lang=""en"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>Your Modern Home Awaits</title>
+</head>
+<body style=""margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #0d0f12; color: #e2e8f0; -webkit-font-smoothing: antialiased;"">
+    
+    <!-- Outer Wrapper -->
+    <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #0d0f12; background-image: linear-gradient(to bottom, #0d0f12, #1a202c);"">
+        <tr>
+            <td align=""center"" style=""padding: 40px 10px;"">
+                
+                <!-- Main Content Container with simulated glass/border -->
+                <table width=""600"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #1a202c; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; max-width: 600px; margin: 0 auto; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);"">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style=""padding: 30px 40px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05);"">
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td>
+                                        <!-- Logo simulation -->
+                                        <div style=""font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;"">
+                                            <span style=""color: #60a5fa;"">NHS</span>HOME<span style=""color: #94a3b8; font-weight: 400;"">MATCH</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td style=""position: relative; background-color: #0f172a;"">
+                            <img src=""https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"" alt=""Beautiful Modern Home"" style=""width: 100%; max-width: 600px; display: block; height: auto; opacity: 0.9;"" />
+                        </td>
+                    </tr>
+                    
+                    <!-- Headline -->
+                    <tr>
+                        <td style=""padding: 40px 40px 10px 40px;"">
+                            <h1 style=""margin: 0; color: #ffffff; font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -1px;"">
+                                Discover Your<br>
+                                <span style=""background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #60a5fa;"">Perfect Lifestyle.</span>
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Dynamic Body Text (Gemini Output) -->
+                    <tr>
+                        <td style=""padding: 20px 40px 30px 40px; color: #94a3b8; font-size: 16px; line-height: 1.7;"">
+                            <p style='margin-bottom: 15px;'>Dear Olivia P . Davis,</p><p style='margin-bottom: 15px;'>I hope this message finds you well! Based on your profile as a Stable But Stagnant Young Family, I wanted to reach out with some exciting news.</p><p style='margin-bottom: 15px;'>We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.</p><p style='margin-bottom: 15px;'>I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.</p><p style='margin-bottom: 15px;'>Would you be available this week or next for a visit? I'm flexible and can work around your schedule.</p><p style='margin-bottom: 15px;'>Looking forward to hearing from you!<br><br>Best regards,<br>Your Real Estate Team</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Divider -->
+                    <tr>
+                        <td style=""padding: 0 40px;"">
+                            <div style=""height: 1px; background-color: rgba(255,255,255,0.08);""></div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Recommendations Header -->
+                    <tr>
+                        <td style=""padding: 35px 40px 15px 40px;"">
+                            <p style=""margin: 0; color: #60a5fa; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;"">Curated For You</p>
+                            <h2 style=""margin: 5px 0 0 0; color: #ffffff; font-size: 24px; font-weight: 600;"">Top Recommended Communities</h2>
+                        </td>
+                    </tr>
+                    
+                    <!-- Inventory Cards -->
+                    
+                    <!-- Community Card: Dundee Area Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Dundee Area Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Dundee Area Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, FL</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Living</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Outdoor Enthusiast</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style swimming pool with expansive sundeck and shaded cabana</div><div style=""margin-bottom: 4px;"">• Children's splash pad and adventure playground</div><div style=""margin-bottom: 4px;"">• Community clubhouse with gathering areas and event space</div><div style=""margin-bottom: 4px;"">• Miles of scenic walking and biking trails</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Dundee Elementary Academy</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Dundee Ridge Middle School</div><div style=""font-size: 11px; color: #64748b;"">Middle • <span style=""color: #fbbf24; font-weight: 600;"">5/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Lake Region High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Jefferson Estates -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Jefferson Estates"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Jefferson Estates</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, PA</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Living</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Commuter-Friendly</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Curated community green spaces</div><div style=""margin-bottom: 4px;"">• Paved walking paths throughout the development</div><div style=""margin-bottom: 4px;"">• Children's tot lot playground</div><div style=""margin-bottom: 4px;"">• Professionally designed streetscapes with mature landscaping</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Gill Hall Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #34d399; font-weight: 600;"">8/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Thomas Jefferson High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #34d399; font-weight: 600;"">8/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Mars Area Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Mars Area Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Mars Area Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, PA</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Excellent School District</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Living</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style zero-entry pool with sun deck</div><div style=""margin-bottom: 4px;"">• Private resident clubhouse with catering kitchen and social lounge</div><div style=""margin-bottom: 4px;"">• State-of-the-art fitness center with yoga studio</div><div style=""margin-bottom: 4px;"">• Miles of scenic walking and biking trails</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Mars Area Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #34d399; font-weight: 600;"">9/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Mars Area High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #34d399; font-weight: 600;"">9/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    
+                    <!-- Bottom CTA Area -->
+                    <tr>
+                        <td style=""padding: 40px; text-align: center; background-color: rgba(96, 165, 250, 0.03); border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <h3 style=""margin: 0 0 20px 0; color: #ffffff; font-size: 20px; font-weight: 600;"">Ready to see them in person?</h3>
+                            <table align=""center"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td align=""center"" style=""border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);"">
+                                        <a href=""#"" target=""_blank"" style=""font-size: 16px; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; display: inline-block; font-weight: 600;"">Schedule a Private Tour</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style=""background-color: #0f172a; padding: 30px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <p style=""margin: 0 0 10px 0; color: #64748b; font-size: 13px; line-height: 1.5;"">
+                                This curated collection was prepared exclusively for <strong>Olivia P . Davis</strong>.<br>
+                                Pricing and availability are subject to change.
+                            </p>
+                            <p style=""margin: 20px 0 0 0; color: #475569; font-size: 12px;"">
+                                © 2026 NHS Home Match. All rights reserved.<br>
+                                <a href=""#"" style=""color: #64748b; text-decoration: underline;"">Unsubscribe</a> or manage your preferences.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+"
+Elijah K. Ramirez,40-54,"$150,001-$200,000 per year",One,Divorced,CA,Upwardly Mobile Independent Single,Maronda,VTG Timber Ridge,Vantage Homes - Colorado Springs,Maronda,Hayden Homes,Challenger Homes,"{'predicted_community': 'VTG Timber Ridge', 'predicted_builder': 'maronda', 'available_communities': [{'community_name': 'Heritage At Warrenton', 'address': 'Unknown Location', 'state': '', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/va/warrenton/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style outdoor swimming pool with expansive sundeck', 'Community clubhouse with multi-purpose room and catering kitchen', 'Fitness center with cardio and strength training equipment', 'Miles of paved walking and biking trails integrated with green spaces', ""Children's playground and tot lot""], 'schools': [{'name': 'H.M. Pearson Elementary School', 'type': 'Elementary', 'rating': '6/10'}, {'name': 'Fauquier High School', 'type': 'High School', 'rating': '6/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Living', 'Access to Outdoors', 'Commuter-Friendly']}, {'community_name': 'Forest Lake Preserve', 'address': 'Port Orange, FL', 'state': 'FL', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/fl/port-orange/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style zero-entry swimming pool with sun deck', 'Spacious community clubhouse with gathering rooms', ""Children's playground and tot lot with shade structures"", 'Interconnected walking, jogging, and biking trails'], 'schools': [{'name': 'Cypress Creek Elementary School', 'type': 'Elementary', 'rating': '8/10'}, {'name': 'Creekside Middle School', 'type': 'Middle', 'rating': '7/10'}, {'name': 'Spruce Creek High School', 'type': 'High School', 'rating': '9/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Comfort', 'Outdoor Recreation Focused', 'Convenient Coastal Access']}, {'community_name': 'Inverness Area Communities', 'address': 'FL', 'state': 'FL', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/fl/inverness/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style community swimming pool with expansive sun deck and cabanas', 'Resident-exclusive clubhouse with gathering spaces and catering kitchen', 'Paved walking and biking trails winding through natural preserves and green spaces', ""Children's adventure playground with shaded seating areas""], 'schools': [{'name': 'Inverness Primary School', 'type': 'Elementary', 'rating': '7/10'}, {'name': 'Citrus High School', 'type': 'High School', 'rating': '7/10'}], 'lifestyle_tags': ['Family-Friendly', 'Outdoor Enthusiast', 'Nature-Focused', 'Relaxed Suburban Living']}], 'total_found': 3, 'national_fallback': True}","Subject: Exciting Home Options Available for You, Elijah K. Ramirez!
+
+Dear Elijah K. Ramirez,
+
+I hope this message finds you well! Based on your profile as a Upwardly Mobile Independent Single, I wanted to reach out with some exciting news.
+
+We have identified that you would be a great fit for homes from maronda. These homes are an excellent value for you and offer excellent value in today's market.
+
+Currently Available from maronda:
+1. Unknown Location
+2. Port Orange, FL
+3. FL
+
+I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.
+
+Would you be available this week or next for a visit? I'm flexible and can work around your schedule.
+
+Looking forward to hearing from you!
+
+Best regards,
+Your Real Estate Team
+
+---
+To unsubscribe from these emails, please reply with ""UNSUBSCRIBE"" or contact us directly.","
+<!DOCTYPE html>
+<html lang=""en"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>Your Modern Home Awaits</title>
+</head>
+<body style=""margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #0d0f12; color: #e2e8f0; -webkit-font-smoothing: antialiased;"">
+    
+    <!-- Outer Wrapper -->
+    <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #0d0f12; background-image: linear-gradient(to bottom, #0d0f12, #1a202c);"">
+        <tr>
+            <td align=""center"" style=""padding: 40px 10px;"">
+                
+                <!-- Main Content Container with simulated glass/border -->
+                <table width=""600"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #1a202c; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; max-width: 600px; margin: 0 auto; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);"">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style=""padding: 30px 40px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05);"">
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td>
+                                        <!-- Logo simulation -->
+                                        <div style=""font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;"">
+                                            <span style=""color: #60a5fa;"">NHS</span>HOME<span style=""color: #94a3b8; font-weight: 400;"">MATCH</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td style=""position: relative; background-color: #0f172a;"">
+                            <img src=""https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"" alt=""Beautiful Modern Home"" style=""width: 100%; max-width: 600px; display: block; height: auto; opacity: 0.9;"" />
+                        </td>
+                    </tr>
+                    
+                    <!-- Headline -->
+                    <tr>
+                        <td style=""padding: 40px 40px 10px 40px;"">
+                            <h1 style=""margin: 0; color: #ffffff; font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -1px;"">
+                                Discover Your<br>
+                                <span style=""background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #60a5fa;"">Perfect Lifestyle.</span>
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Dynamic Body Text (Gemini Output) -->
+                    <tr>
+                        <td style=""padding: 20px 40px 30px 40px; color: #94a3b8; font-size: 16px; line-height: 1.7;"">
+                            <p style='margin-bottom: 15px;'>Dear Elijah K. Ramirez,</p><p style='margin-bottom: 15px;'>I hope this message finds you well! Based on your profile as a Upwardly Mobile Independent Single, I wanted to reach out with some exciting news.</p><p style='margin-bottom: 15px;'>We have identified that you would be a great fit for homes from maronda. These homes are an excellent value for you and offer excellent value in today's market.</p><p style='margin-bottom: 15px;'>I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.</p><p style='margin-bottom: 15px;'>Would you be available this week or next for a visit? I'm flexible and can work around your schedule.</p><p style='margin-bottom: 15px;'>Looking forward to hearing from you!<br><br>Best regards,<br>Your Real Estate Team</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Divider -->
+                    <tr>
+                        <td style=""padding: 0 40px;"">
+                            <div style=""height: 1px; background-color: rgba(255,255,255,0.08);""></div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Recommendations Header -->
+                    <tr>
+                        <td style=""padding: 35px 40px 15px 40px;"">
+                            <p style=""margin: 0; color: #60a5fa; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;"">Curated For You</p>
+                            <h2 style=""margin: 5px 0 0 0; color: #ffffff; font-size: 24px; font-weight: 600;"">Top Recommended Communities</h2>
+                        </td>
+                    </tr>
+                    
+                    <!-- Inventory Cards -->
+                    
+                    <!-- Community Card: Heritage At Warrenton -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Heritage At Warrenton"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Heritage At Warrenton</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, </p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Living</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Access to Outdoors</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style outdoor swimming pool with expansive sundeck</div><div style=""margin-bottom: 4px;"">• Community clubhouse with multi-purpose room and catering kitchen</div><div style=""margin-bottom: 4px;"">• Fitness center with cardio and strength training equipment</div><div style=""margin-bottom: 4px;"">• Miles of paved walking and biking trails integrated with green spaces</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">H.M. Pearson Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Fauquier High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Forest Lake Preserve -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Forest Lake Preserve"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Forest Lake Preserve</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, FL</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Comfort</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Outdoor Recreation Focused</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style zero-entry swimming pool with sun deck</div><div style=""margin-bottom: 4px;"">• Spacious community clubhouse with gathering rooms</div><div style=""margin-bottom: 4px;"">• Children's playground and tot lot with shade structures</div><div style=""margin-bottom: 4px;"">• Interconnected walking, jogging, and biking trails</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Cypress Creek Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #34d399; font-weight: 600;"">8/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Creekside Middle School</div><div style=""font-size: 11px; color: #64748b;"">Middle • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Spruce Creek High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #34d399; font-weight: 600;"">9/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Inverness Area Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Inverness Area Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Inverness Area Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, FL</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Outdoor Enthusiast</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Nature-Focused</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style community swimming pool with expansive sun deck and cabanas</div><div style=""margin-bottom: 4px;"">• Resident-exclusive clubhouse with gathering spaces and catering kitchen</div><div style=""margin-bottom: 4px;"">• Paved walking and biking trails winding through natural preserves and green spaces</div><div style=""margin-bottom: 4px;"">• Children's adventure playground with shaded seating areas</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Inverness Primary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Citrus High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    
+                    <!-- Bottom CTA Area -->
+                    <tr>
+                        <td style=""padding: 40px; text-align: center; background-color: rgba(96, 165, 250, 0.03); border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <h3 style=""margin: 0 0 20px 0; color: #ffffff; font-size: 20px; font-weight: 600;"">Ready to see them in person?</h3>
+                            <table align=""center"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td align=""center"" style=""border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);"">
+                                        <a href=""#"" target=""_blank"" style=""font-size: 16px; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; display: inline-block; font-weight: 600;"">Schedule a Private Tour</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style=""background-color: #0f172a; padding: 30px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <p style=""margin: 0 0 10px 0; color: #64748b; font-size: 13px; line-height: 1.5;"">
+                                This curated collection was prepared exclusively for <strong>Elijah K. Ramirez</strong>.<br>
+                                Pricing and availability are subject to change.
+                            </p>
+                            <p style=""margin: 20px 0 0 0; color: #475569; font-size: 12px;"">
+                                © 2026 NHS Home Match. All rights reserved.<br>
+                                <a href=""#"" style=""color: #64748b; text-decoration: underline;"">Unsubscribe</a> or manage your preferences.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+"
+Maya J. Chen,18-24,"$40,000 - $50,000 per year",None,"Single, never married",PA,Limited Capacity Mature Family,Maronda,River North,Hayden Homes - Central OR,Maronda,Hayden Homes,Challenger Homes,"{'predicted_community': 'River North', 'predicted_builder': 'maronda', 'available_communities': [{'community_name': 'North Hills', 'address': 'North Hills, PA', 'state': 'PA', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/pa/north-hills/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Modern Floorplans', 'Energy Efficient Design', 'Smart Home Ready'], 'schools': [{'name': 'Local District Schools', 'type': 'K-12', 'rating': 'TBD'}], 'lifestyle_tags': ['New Construction', 'Desirable Location']}, {'community_name': 'Pa', 'address': 'PA', 'state': 'PA', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/pa/canonsburg/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Modern Floorplans', 'Energy Efficient Design', 'Smart Home Ready'], 'schools': [{'name': 'Local District Schools', 'type': 'K-12', 'rating': 'TBD'}], 'lifestyle_tags': ['New Construction', 'Desirable Location']}, {'community_name': 'Franklin Park', 'address': 'Franklin Park, PA', 'state': 'PA', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/pa/franklin-park/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Modern Floorplans', 'Energy Efficient Design', 'Smart Home Ready'], 'schools': [{'name': 'Local District Schools', 'type': 'K-12', 'rating': 'TBD'}], 'lifestyle_tags': ['New Construction', 'Desirable Location']}], 'total_found': 3, 'national_fallback': False}","Subject: Exciting Home Options Available for You, Maya J. Chen!
+
+Dear Maya J. Chen,
+
+I hope this message finds you well! Based on your profile as a Limited Capacity Mature Family, I wanted to reach out with some exciting news.
+
+We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.
+
+Currently Available from maronda:
+1. North Hills, PA
+2. PA
+3. Franklin Park, PA
+
+I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.
+
+Would you be available this week or next for a visit? I'm flexible and can work around your schedule.
+
+Looking forward to hearing from you!
+
+Best regards,
+Your Real Estate Team
+
+---
+To unsubscribe from these emails, please reply with ""UNSUBSCRIBE"" or contact us directly.","
+<!DOCTYPE html>
+<html lang=""en"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>Your Modern Home Awaits</title>
+</head>
+<body style=""margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #0d0f12; color: #e2e8f0; -webkit-font-smoothing: antialiased;"">
+    
+    <!-- Outer Wrapper -->
+    <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #0d0f12; background-image: linear-gradient(to bottom, #0d0f12, #1a202c);"">
+        <tr>
+            <td align=""center"" style=""padding: 40px 10px;"">
+                
+                <!-- Main Content Container with simulated glass/border -->
+                <table width=""600"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #1a202c; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; max-width: 600px; margin: 0 auto; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);"">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style=""padding: 30px 40px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05);"">
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td>
+                                        <!-- Logo simulation -->
+                                        <div style=""font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;"">
+                                            <span style=""color: #60a5fa;"">NHS</span>HOME<span style=""color: #94a3b8; font-weight: 400;"">MATCH</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td style=""position: relative; background-color: #0f172a;"">
+                            <img src=""https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"" alt=""Beautiful Modern Home"" style=""width: 100%; max-width: 600px; display: block; height: auto; opacity: 0.9;"" />
+                        </td>
+                    </tr>
+                    
+                    <!-- Headline -->
+                    <tr>
+                        <td style=""padding: 40px 40px 10px 40px;"">
+                            <h1 style=""margin: 0; color: #ffffff; font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -1px;"">
+                                Discover Your<br>
+                                <span style=""background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #60a5fa;"">Perfect Lifestyle.</span>
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Dynamic Body Text (Gemini Output) -->
+                    <tr>
+                        <td style=""padding: 20px 40px 30px 40px; color: #94a3b8; font-size: 16px; line-height: 1.7;"">
+                            <p style='margin-bottom: 15px;'>Dear Maya J. Chen,</p><p style='margin-bottom: 15px;'>I hope this message finds you well! Based on your profile as a Limited Capacity Mature Family, I wanted to reach out with some exciting news.</p><p style='margin-bottom: 15px;'>We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.</p><p style='margin-bottom: 15px;'>I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.</p><p style='margin-bottom: 15px;'>Would you be available this week or next for a visit? I'm flexible and can work around your schedule.</p><p style='margin-bottom: 15px;'>Looking forward to hearing from you!<br><br>Best regards,<br>Your Real Estate Team</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Divider -->
+                    <tr>
+                        <td style=""padding: 0 40px;"">
+                            <div style=""height: 1px; background-color: rgba(255,255,255,0.08);""></div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Recommendations Header -->
+                    <tr>
+                        <td style=""padding: 35px 40px 15px 40px;"">
+                            <p style=""margin: 0; color: #60a5fa; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;"">Curated For You</p>
+                            <h2 style=""margin: 5px 0 0 0; color: #ffffff; font-size: 24px; font-weight: 600;"">Top Recommended Communities</h2>
+                        </td>
+                    </tr>
+                    
+                    <!-- Inventory Cards -->
+                    
+                    <!-- Community Card: North Hills -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""North Hills"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">North Hills</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, PA</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">New Construction</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Desirable Location</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Modern Floorplans</div><div style=""margin-bottom: 4px;"">• Energy Efficient Design</div><div style=""margin-bottom: 4px;"">• Smart Home Ready</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Local District Schools</div><div style=""font-size: 11px; color: #64748b;"">K-12 • <span style=""color: #fbbf24; font-weight: 600;"">TBD</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Pa -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Pa"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Pa</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, PA</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">New Construction</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Desirable Location</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Modern Floorplans</div><div style=""margin-bottom: 4px;"">• Energy Efficient Design</div><div style=""margin-bottom: 4px;"">• Smart Home Ready</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Local District Schools</div><div style=""font-size: 11px; color: #64748b;"">K-12 • <span style=""color: #fbbf24; font-weight: 600;"">TBD</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Franklin Park -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Franklin Park"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Franklin Park</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, PA</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">New Construction</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Desirable Location</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Modern Floorplans</div><div style=""margin-bottom: 4px;"">• Energy Efficient Design</div><div style=""margin-bottom: 4px;"">• Smart Home Ready</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Local District Schools</div><div style=""font-size: 11px; color: #64748b;"">K-12 • <span style=""color: #fbbf24; font-weight: 600;"">TBD</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    
+                    <!-- Bottom CTA Area -->
+                    <tr>
+                        <td style=""padding: 40px; text-align: center; background-color: rgba(96, 165, 250, 0.03); border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <h3 style=""margin: 0 0 20px 0; color: #ffffff; font-size: 20px; font-weight: 600;"">Ready to see them in person?</h3>
+                            <table align=""center"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td align=""center"" style=""border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);"">
+                                        <a href=""#"" target=""_blank"" style=""font-size: 16px; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; display: inline-block; font-weight: 600;"">Schedule a Private Tour</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style=""background-color: #0f172a; padding: 30px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <p style=""margin: 0 0 10px 0; color: #64748b; font-size: 13px; line-height: 1.5;"">
+                                This curated collection was prepared exclusively for <strong>Maya J. Chen</strong>.<br>
+                                Pricing and availability are subject to change.
+                            </p>
+                            <p style=""margin: 20px 0 0 0; color: #475569; font-size: 12px;"">
+                                © 2026 NHS Home Match. All rights reserved.<br>
+                                <a href=""#"" style=""color: #64748b; text-decoration: underline;"">Unsubscribe</a> or manage your preferences.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+"
+Ethan B. Miller,65-74,"$50,001 - $65,001 per year",Five or more,Widowed,OH,Stable But Stagnant Single Retiree,Maronda,Palm Coast Scattered Lots 27,Maronda Homes - Jacksonville,Maronda,Hayden Homes,Challenger Homes,"{'predicted_community': 'Palm Coast Scattered Lots 27', 'predicted_builder': 'maronda', 'available_communities': [{'community_name': 'Columbus Communities', 'address': 'Columbus Communities, OH', 'state': 'OH', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/oh/columbus/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Modern Floorplans', 'Energy Efficient Design', 'Smart Home Ready'], 'schools': [{'name': 'Local District Schools', 'type': 'K-12', 'rating': 'TBD'}], 'lifestyle_tags': ['New Construction', 'Desirable Location']}, {'community_name': 'Oh', 'address': 'OH', 'state': 'OH', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/oh/groveport/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Modern Floorplans', 'Energy Efficient Design', 'Smart Home Ready'], 'schools': [{'name': 'Local District Schools', 'type': 'K-12', 'rating': 'TBD'}], 'lifestyle_tags': ['New Construction', 'Desirable Location']}], 'total_found': 2, 'national_fallback': False}","Subject: Exciting Home Options Available for You, Ethan B. Miller!
+
+Dear Ethan B. Miller,
+
+I hope this message finds you well! Based on your profile as a Stable But Stagnant Single Retiree, I wanted to reach out with some exciting news.
+
+We have identified that you would be a great fit for homes from maronda. These homes are ideal for your lifestyle and offer excellent value in today's market.
+
+Currently Available from maronda:
+1. Columbus Communities, OH
+2. OH
+
+I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.
+
+Would you be available this week or next for a visit? I'm flexible and can work around your schedule.
+
+Looking forward to hearing from you!
+
+Best regards,
+Your Real Estate Team
+
+---
+To unsubscribe from these emails, please reply with ""UNSUBSCRIBE"" or contact us directly.","
+<!DOCTYPE html>
+<html lang=""en"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>Your Modern Home Awaits</title>
+</head>
+<body style=""margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #0d0f12; color: #e2e8f0; -webkit-font-smoothing: antialiased;"">
+    
+    <!-- Outer Wrapper -->
+    <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #0d0f12; background-image: linear-gradient(to bottom, #0d0f12, #1a202c);"">
+        <tr>
+            <td align=""center"" style=""padding: 40px 10px;"">
+                
+                <!-- Main Content Container with simulated glass/border -->
+                <table width=""600"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #1a202c; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; max-width: 600px; margin: 0 auto; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);"">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style=""padding: 30px 40px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05);"">
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td>
+                                        <!-- Logo simulation -->
+                                        <div style=""font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;"">
+                                            <span style=""color: #60a5fa;"">NHS</span>HOME<span style=""color: #94a3b8; font-weight: 400;"">MATCH</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td style=""position: relative; background-color: #0f172a;"">
+                            <img src=""https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"" alt=""Beautiful Modern Home"" style=""width: 100%; max-width: 600px; display: block; height: auto; opacity: 0.9;"" />
+                        </td>
+                    </tr>
+                    
+                    <!-- Headline -->
+                    <tr>
+                        <td style=""padding: 40px 40px 10px 40px;"">
+                            <h1 style=""margin: 0; color: #ffffff; font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -1px;"">
+                                Discover Your<br>
+                                <span style=""background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #60a5fa;"">Perfect Lifestyle.</span>
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Dynamic Body Text (Gemini Output) -->
+                    <tr>
+                        <td style=""padding: 20px 40px 30px 40px; color: #94a3b8; font-size: 16px; line-height: 1.7;"">
+                            <p style='margin-bottom: 15px;'>Dear Ethan B. Miller,</p><p style='margin-bottom: 15px;'>I hope this message finds you well! Based on your profile as a Stable But Stagnant Single Retiree, I wanted to reach out with some exciting news.</p><p style='margin-bottom: 15px;'>We have identified that you would be a great fit for homes from maronda. These homes are ideal for your lifestyle and offer excellent value in today's market.</p><p style='margin-bottom: 15px;'>I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.</p><p style='margin-bottom: 15px;'>Would you be available this week or next for a visit? I'm flexible and can work around your schedule.</p><p style='margin-bottom: 15px;'>Looking forward to hearing from you!<br><br>Best regards,<br>Your Real Estate Team</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Divider -->
+                    <tr>
+                        <td style=""padding: 0 40px;"">
+                            <div style=""height: 1px; background-color: rgba(255,255,255,0.08);""></div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Recommendations Header -->
+                    <tr>
+                        <td style=""padding: 35px 40px 15px 40px;"">
+                            <p style=""margin: 0; color: #60a5fa; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;"">Curated For You</p>
+                            <h2 style=""margin: 5px 0 0 0; color: #ffffff; font-size: 24px; font-weight: 600;"">Top Recommended Communities</h2>
+                        </td>
+                    </tr>
+                    
+                    <!-- Inventory Cards -->
+                    
+                    <!-- Community Card: Columbus Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Columbus Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Columbus Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, OH</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">New Construction</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Desirable Location</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Modern Floorplans</div><div style=""margin-bottom: 4px;"">• Energy Efficient Design</div><div style=""margin-bottom: 4px;"">• Smart Home Ready</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Local District Schools</div><div style=""font-size: 11px; color: #64748b;"">K-12 • <span style=""color: #fbbf24; font-weight: 600;"">TBD</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Oh -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Oh"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Oh</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, OH</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">New Construction</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Desirable Location</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Modern Floorplans</div><div style=""margin-bottom: 4px;"">• Energy Efficient Design</div><div style=""margin-bottom: 4px;"">• Smart Home Ready</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Local District Schools</div><div style=""font-size: 11px; color: #64748b;"">K-12 • <span style=""color: #fbbf24; font-weight: 600;"">TBD</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    
+                    <!-- Bottom CTA Area -->
+                    <tr>
+                        <td style=""padding: 40px; text-align: center; background-color: rgba(96, 165, 250, 0.03); border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <h3 style=""margin: 0 0 20px 0; color: #ffffff; font-size: 20px; font-weight: 600;"">Ready to see them in person?</h3>
+                            <table align=""center"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td align=""center"" style=""border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);"">
+                                        <a href=""#"" target=""_blank"" style=""font-size: 16px; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; display: inline-block; font-weight: 600;"">Schedule a Private Tour</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style=""background-color: #0f172a; padding: 30px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <p style=""margin: 0 0 10px 0; color: #64748b; font-size: 13px; line-height: 1.5;"">
+                                This curated collection was prepared exclusively for <strong>Ethan B. Miller</strong>.<br>
+                                Pricing and availability are subject to change.
+                            </p>
+                            <p style=""margin: 20px 0 0 0; color: #475569; font-size: 12px;"">
+                                © 2026 NHS Home Match. All rights reserved.<br>
+                                <a href=""#"" style=""color: #64748b; text-decoration: underline;"">Unsubscribe</a> or manage your preferences.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+"
+Chloe A. White,55-64,"$250,001-$400,000 per year",Three,Remarried or subsequent domestic partnership,NC,Upwardly Mobile Blended Family,Maronda,Autumn Chase Townhomes (ACT),Garman Builders - Philadelphia,Maronda,Hayden Homes,Challenger Homes,"{'predicted_community': 'Autumn Chase Townhomes (ACT)', 'predicted_builder': 'maronda', 'available_communities': [{'community_name': 'All Pittsburgh Communities', 'address': 'All Pittsburgh Communities, PA', 'state': 'PA', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/pa/pittsburgh/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Modern Floorplans', 'Energy Efficient Design', 'Smart Home Ready'], 'schools': [{'name': 'Local District Schools', 'type': 'K-12', 'rating': 'TBD'}], 'lifestyle_tags': ['New Construction', 'Desirable Location']}, {'community_name': 'Independence Area Communities', 'address': 'Independence', 'state': '', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/ky/independence/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Community Swimming Pool with Sundeck', ""Children's Playground and Tot Lot"", 'Expansive Green Spaces and Walking Paths', 'Community Gathering Pavilion'], 'schools': [{'name': 'Hinsdale Elementary School', 'type': 'Elementary', 'rating': '7/10'}, {'name': 'Simon Kenton High School', 'type': 'High School', 'rating': '7/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Living', 'Commuter-Friendly', 'Outdoor Recreation']}, {'community_name': 'Brooksville Area Communities', 'address': 'Brooksville, FL', 'state': 'FL', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/fl/brooksville/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style Community Pool with Sundeck', 'Modern Fitness Center and Yoga Studio', ""Children's Playground and Splash Pad"", 'Scenic Walking Trails and Nature Preserves', 'Multi-purpose Clubhouse for Resident Events'], 'schools': [{'name': 'Moton Elementary School', 'type': 'Elementary', 'rating': '7/10'}, {'name': 'Parrott Middle School', 'type': 'Middle', 'rating': '6/10'}, {'name': 'Hernando High School', 'type': 'High School', 'rating': '6/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Living', 'Outdoor Enthusiast', 'Active Lifestyle']}], 'total_found': 3, 'national_fallback': True}","Subject: Exciting Home Options Available for You, Chloe A. White!
+
+Dear Chloe A. White,
+
+I hope this message finds you well! Based on your profile as a Upwardly Mobile Blended Family, I wanted to reach out with some exciting news.
+
+We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.
+
+Currently Available from maronda:
+1. All Pittsburgh Communities, PA
+2. Independence
+3. Brooksville, FL
+
+I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.
+
+Would you be available this week or next for a visit? I'm flexible and can work around your schedule.
+
+Looking forward to hearing from you!
+
+Best regards,
+Your Real Estate Team
+
+---
+To unsubscribe from these emails, please reply with ""UNSUBSCRIBE"" or contact us directly.","
+<!DOCTYPE html>
+<html lang=""en"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>Your Modern Home Awaits</title>
+</head>
+<body style=""margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #0d0f12; color: #e2e8f0; -webkit-font-smoothing: antialiased;"">
+    
+    <!-- Outer Wrapper -->
+    <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #0d0f12; background-image: linear-gradient(to bottom, #0d0f12, #1a202c);"">
+        <tr>
+            <td align=""center"" style=""padding: 40px 10px;"">
+                
+                <!-- Main Content Container with simulated glass/border -->
+                <table width=""600"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #1a202c; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; max-width: 600px; margin: 0 auto; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);"">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style=""padding: 30px 40px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05);"">
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td>
+                                        <!-- Logo simulation -->
+                                        <div style=""font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;"">
+                                            <span style=""color: #60a5fa;"">NHS</span>HOME<span style=""color: #94a3b8; font-weight: 400;"">MATCH</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td style=""position: relative; background-color: #0f172a;"">
+                            <img src=""https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"" alt=""Beautiful Modern Home"" style=""width: 100%; max-width: 600px; display: block; height: auto; opacity: 0.9;"" />
+                        </td>
+                    </tr>
+                    
+                    <!-- Headline -->
+                    <tr>
+                        <td style=""padding: 40px 40px 10px 40px;"">
+                            <h1 style=""margin: 0; color: #ffffff; font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -1px;"">
+                                Discover Your<br>
+                                <span style=""background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #60a5fa;"">Perfect Lifestyle.</span>
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Dynamic Body Text (Gemini Output) -->
+                    <tr>
+                        <td style=""padding: 20px 40px 30px 40px; color: #94a3b8; font-size: 16px; line-height: 1.7;"">
+                            <p style='margin-bottom: 15px;'>Dear Chloe A. White,</p><p style='margin-bottom: 15px;'>I hope this message finds you well! Based on your profile as a Upwardly Mobile Blended Family, I wanted to reach out with some exciting news.</p><p style='margin-bottom: 15px;'>We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.</p><p style='margin-bottom: 15px;'>I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.</p><p style='margin-bottom: 15px;'>Would you be available this week or next for a visit? I'm flexible and can work around your schedule.</p><p style='margin-bottom: 15px;'>Looking forward to hearing from you!<br><br>Best regards,<br>Your Real Estate Team</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Divider -->
+                    <tr>
+                        <td style=""padding: 0 40px;"">
+                            <div style=""height: 1px; background-color: rgba(255,255,255,0.08);""></div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Recommendations Header -->
+                    <tr>
+                        <td style=""padding: 35px 40px 15px 40px;"">
+                            <p style=""margin: 0; color: #60a5fa; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;"">Curated For You</p>
+                            <h2 style=""margin: 5px 0 0 0; color: #ffffff; font-size: 24px; font-weight: 600;"">Top Recommended Communities</h2>
+                        </td>
+                    </tr>
+                    
+                    <!-- Inventory Cards -->
+                    
+                    <!-- Community Card: All Pittsburgh Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""All Pittsburgh Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">All Pittsburgh Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, PA</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">New Construction</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Desirable Location</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Modern Floorplans</div><div style=""margin-bottom: 4px;"">• Energy Efficient Design</div><div style=""margin-bottom: 4px;"">• Smart Home Ready</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Local District Schools</div><div style=""font-size: 11px; color: #64748b;"">K-12 • <span style=""color: #fbbf24; font-weight: 600;"">TBD</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Independence Area Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Independence Area Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Independence Area Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, </p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Living</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Commuter-Friendly</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Community Swimming Pool with Sundeck</div><div style=""margin-bottom: 4px;"">• Children's Playground and Tot Lot</div><div style=""margin-bottom: 4px;"">• Expansive Green Spaces and Walking Paths</div><div style=""margin-bottom: 4px;"">• Community Gathering Pavilion</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Hinsdale Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Simon Kenton High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Brooksville Area Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Brooksville Area Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Brooksville Area Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, FL</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Living</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Outdoor Enthusiast</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style Community Pool with Sundeck</div><div style=""margin-bottom: 4px;"">• Modern Fitness Center and Yoga Studio</div><div style=""margin-bottom: 4px;"">• Children's Playground and Splash Pad</div><div style=""margin-bottom: 4px;"">• Scenic Walking Trails and Nature Preserves</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Moton Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Parrott Middle School</div><div style=""font-size: 11px; color: #64748b;"">Middle • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Hernando High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    
+                    <!-- Bottom CTA Area -->
+                    <tr>
+                        <td style=""padding: 40px; text-align: center; background-color: rgba(96, 165, 250, 0.03); border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <h3 style=""margin: 0 0 20px 0; color: #ffffff; font-size: 20px; font-weight: 600;"">Ready to see them in person?</h3>
+                            <table align=""center"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td align=""center"" style=""border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);"">
+                                        <a href=""#"" target=""_blank"" style=""font-size: 16px; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; display: inline-block; font-weight: 600;"">Schedule a Private Tour</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style=""background-color: #0f172a; padding: 30px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <p style=""margin: 0 0 10px 0; color: #64748b; font-size: 13px; line-height: 1.5;"">
+                                This curated collection was prepared exclusively for <strong>Chloe A. White</strong>.<br>
+                                Pricing and availability are subject to change.
+                            </p>
+                            <p style=""margin: 20px 0 0 0; color: #475569; font-size: 12px;"">
+                                © 2026 NHS Home Match. All rights reserved.<br>
+                                <a href=""#"" style=""color: #64748b; text-decoration: underline;"">Unsubscribe</a> or manage your preferences.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+"
+Noah S. Taylor,Under 18,"Under $40,000 per year","None, but we're currently expecting","Single, never married",AZ,Limited Capacity Young Family,Maronda,Poinciana,Maronda - Melbourne North,Maronda,Hayden Homes,Challenger Homes,"{'predicted_community': 'Poinciana', 'predicted_builder': 'maronda', 'available_communities': [{'community_name': 'Maronda Homes Northern Virginia Communities', 'address': 'All Northern Virginia Communities', 'state': '', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/va/northern-virginia/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style Swimming Pool with sun deck and cabanas', 'State-of-the-Art Fitness Center with cardio and strength equipment', 'Expansive Clubhouse with gathering spaces and event rooms', 'Multi-sport Courts (Tennis, Pickleball, Basketball)', 'Miles of Paved Walking and Biking Trails interconnected within the community', ""Children's Adventure Playground and Tot Lot"", 'Dedicated Dog Park'], 'schools': [{'name': 'Belmont Station Elementary School', 'type': 'Elementary', 'rating': '9/10'}, {'name': 'Eagle Ridge Middle School', 'type': 'Middle', 'rating': '8/10'}, {'name': 'Freedom High School', 'type': 'High School', 'rating': '8/10'}], 'lifestyle_tags': ['Family-Friendly', 'Commuter-Centric', 'Suburban Elegance', 'Active Outdoor Living', 'Modern Comforts']}, {'community_name': 'Twin Lakes At Daytona Beach', 'address': 'Daytona Beach, FL', 'state': 'FL', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/fl/daytona/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style Swimming Pool with Sundeck', 'Community Clubhouse with Gathering Spaces', ""Children's Playground and Splash Pad"", 'Walking and Biking Trails', 'Open Green Spaces'], 'schools': [{'name': 'Tomoka Elementary School', 'type': 'Elementary', 'rating': '7/10'}, {'name': 'David C. Hinson Middle School', 'type': 'Middle', 'rating': '6/10'}, {'name': 'Mainland High School', 'type': 'High School', 'rating': '5/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Comfort', 'Commuter-Friendly', 'Coastal Proximity']}, {'community_name': 'The Retreat At Stone Port', 'address': 'Harrisonburg', 'state': '', 'builder': 'Maronda Homes', 'url': 'https://www.marondahomes.com/va/harrisonburg/new-homes-for-sale.html', 'price': 'Contact for pricing', 'beds': 'Contact for details', 'amenities': ['Resort-style community swimming pool with sundeck', 'Modern clubhouse with gathering spaces and fitness center', 'Miles of interconnected walking and biking trails', ""Dedicated children's playground areas"", 'Community green spaces and pocket parks'], 'schools': [{'name': 'Stone Spring Elementary School', 'type': 'Elementary', 'rating': '6/10'}, {'name': 'Thomas Harrison Middle School', 'type': 'Middle', 'rating': '5/10'}, {'name': 'Harrisonburg High School', 'type': 'High School', 'rating': '5/10'}], 'lifestyle_tags': ['Family-Friendly', 'Suburban Comfort', 'Community-Oriented', 'Outdoor Access', 'Modern Living']}], 'total_found': 3, 'national_fallback': True}","Subject: Exciting Home Options Available for You, Noah S. Taylor!
+
+Dear Noah S. Taylor,
+
+I hope this message finds you well! Based on your profile as a Limited Capacity Young Family, I wanted to reach out with some exciting news.
+
+We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.
+
+Currently Available from maronda:
+1. All Northern Virginia Communities
+2. Daytona Beach, FL
+3. Harrisonburg
+
+I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.
+
+Would you be available this week or next for a visit? I'm flexible and can work around your schedule.
+
+Looking forward to hearing from you!
+
+Best regards,
+Your Real Estate Team
+
+---
+To unsubscribe from these emails, please reply with ""UNSUBSCRIBE"" or contact us directly.","
+<!DOCTYPE html>
+<html lang=""en"">
+<head>
+    <meta charset=""UTF-8"">
+    <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+    <title>Your Modern Home Awaits</title>
+</head>
+<body style=""margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #0d0f12; color: #e2e8f0; -webkit-font-smoothing: antialiased;"">
+    
+    <!-- Outer Wrapper -->
+    <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #0d0f12; background-image: linear-gradient(to bottom, #0d0f12, #1a202c);"">
+        <tr>
+            <td align=""center"" style=""padding: 40px 10px;"">
+                
+                <!-- Main Content Container with simulated glass/border -->
+                <table width=""600"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: #1a202c; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; max-width: 600px; margin: 0 auto; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);"">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style=""padding: 30px 40px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05);"">
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td>
+                                        <!-- Logo simulation -->
+                                        <div style=""font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;"">
+                                            <span style=""color: #60a5fa;"">NHS</span>HOME<span style=""color: #94a3b8; font-weight: 400;"">MATCH</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td style=""position: relative; background-color: #0f172a;"">
+                            <img src=""https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"" alt=""Beautiful Modern Home"" style=""width: 100%; max-width: 600px; display: block; height: auto; opacity: 0.9;"" />
+                        </td>
+                    </tr>
+                    
+                    <!-- Headline -->
+                    <tr>
+                        <td style=""padding: 40px 40px 10px 40px;"">
+                            <h1 style=""margin: 0; color: #ffffff; font-size: 32px; font-weight: 800; line-height: 1.2; letter-spacing: -1px;"">
+                                Discover Your<br>
+                                <span style=""background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #60a5fa;"">Perfect Lifestyle.</span>
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Dynamic Body Text (Gemini Output) -->
+                    <tr>
+                        <td style=""padding: 20px 40px 30px 40px; color: #94a3b8; font-size: 16px; line-height: 1.7;"">
+                            <p style='margin-bottom: 15px;'>Dear Noah S. Taylor,</p><p style='margin-bottom: 15px;'>I hope this message finds you well! Based on your profile as a Limited Capacity Young Family, I wanted to reach out with some exciting news.</p><p style='margin-bottom: 15px;'>We have identified that you would be a great fit for homes from maronda. These homes are perfect for your growing family and offer excellent value in today's market.</p><p style='margin-bottom: 15px;'>I'd love to schedule a tour for you to explore these beautiful homes in person. Each community offers unique features and amenities that I think you'll appreciate.</p><p style='margin-bottom: 15px;'>Would you be available this week or next for a visit? I'm flexible and can work around your schedule.</p><p style='margin-bottom: 15px;'>Looking forward to hearing from you!<br><br>Best regards,<br>Your Real Estate Team</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Divider -->
+                    <tr>
+                        <td style=""padding: 0 40px;"">
+                            <div style=""height: 1px; background-color: rgba(255,255,255,0.08);""></div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Recommendations Header -->
+                    <tr>
+                        <td style=""padding: 35px 40px 15px 40px;"">
+                            <p style=""margin: 0; color: #60a5fa; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;"">Curated For You</p>
+                            <h2 style=""margin: 5px 0 0 0; color: #ffffff; font-size: 24px; font-weight: 600;"">Top Recommended Communities</h2>
+                        </td>
+                    </tr>
+                    
+                    <!-- Inventory Cards -->
+                    
+                    <!-- Community Card: Maronda Homes Northern Virginia Communities -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Maronda Homes Northern Virginia Communities"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Maronda Homes Northern Virginia Communities</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, </p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Commuter-Centric</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Elegance</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style Swimming Pool with sun deck and cabanas</div><div style=""margin-bottom: 4px;"">• State-of-the-Art Fitness Center with cardio and strength equipment</div><div style=""margin-bottom: 4px;"">• Expansive Clubhouse with gathering spaces and event rooms</div><div style=""margin-bottom: 4px;"">• Multi-sport Courts (Tennis, Pickleball, Basketball)</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Belmont Station Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #34d399; font-weight: 600;"">9/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Eagle Ridge Middle School</div><div style=""font-size: 11px; color: #64748b;"">Middle • <span style=""color: #34d399; font-weight: 600;"">8/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Freedom High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #34d399; font-weight: 600;"">8/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: Twin Lakes At Daytona Beach -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""Twin Lakes At Daytona Beach"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">Twin Lakes At Daytona Beach</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, FL</p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Comfort</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Commuter-Friendly</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style Swimming Pool with Sundeck</div><div style=""margin-bottom: 4px;"">• Community Clubhouse with Gathering Spaces</div><div style=""margin-bottom: 4px;"">• Children's Playground and Splash Pad</div><div style=""margin-bottom: 4px;"">• Walking and Biking Trails</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Tomoka Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">7/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">David C. Hinson Middle School</div><div style=""font-size: 11px; color: #64748b;"">Middle • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Mainland High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">5/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Community Card: The Retreat At Stone Port -->
+                    <tr>
+                        <td style=""padding: 15px 40px;"">
+                            <!-- Simulated Glass Panel -->
+                            <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""background-color: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden;"">
+                                <tr>
+                                    <!-- Property Image -->
+                                    <td width=""35%"" style=""font-size: 0; line-height: 0; vertical-align: top; background-color: #0f172a;"">
+                                        <img src=""https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"" alt=""The Retreat At Stone Port"" style=""width: 100%; height: 100%; min-height: 220px; object-fit: cover; display: block;"" />
+                                    </td>
+                                    
+                                    <!-- Property Details -->
+                                    <td width=""65%"" style=""padding: 24px; vertical-align: top;"">
+                                        
+                                        <!-- Header & Price -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"" style=""margin-bottom: 12px;"">
+                                            <tr>
+                                                <td style=""vertical-align: top;"">
+                                                    <h4 style=""margin: 0 0 4px 0; color: #ffffff; font-size: 18px; font-weight: 600;"">The Retreat At Stone Port</h4>
+                                                    <p style=""margin: 0; color: #94a3b8; font-size: 13px;"">Local, </p>
+                                                </td>
+                                                <td align=""right"" style=""vertical-align: top;"">
+                                                    <div style=""background-color: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 6px; display: inline-block;"">
+                                                        <span style=""color: #34d399; font-size: 13px; font-weight: 700;"">From Contact for pricing</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- Lifestyle Tags (Pills) -->
+                                        <div style=""margin-bottom: 16px;"">
+                                            <span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Family-Friendly</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Suburban Comfort</span><span style=""background-color: rgba(96, 165, 250, 0.1); border: 1px solid rgba(96, 165, 250, 0.2); color: #60a5fa; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 12px; margin-right: 6px; display: inline-block; margin-bottom: 6px;"">Community-Oriented</span>
+                                        </div>
+                                        
+                                        <!-- Rich Data Divider -->
+                                        <div style=""height: 1px; background-color: rgba(255,255,255,0.06); margin-bottom: 16px;""></div>
+                                        
+                                        <!-- Two Column Data: Amenities & Schools -->
+                                        <table width=""100%"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                            <tr>
+                                                <!-- Premium Amenities Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-right: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">✨ Premium Amenities</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 4px;"">• Resort-style community swimming pool with sundeck</div><div style=""margin-bottom: 4px;"">• Modern clubhouse with gathering spaces and fitness center</div><div style=""margin-bottom: 4px;"">• Miles of interconnected walking and biking trails</div><div style=""margin-bottom: 4px;"">• Dedicated children's playground areas</div>
+                                                    </div>
+                                                </td>
+                                                
+                                                <!-- Top Local Schools Column -->
+                                                <td width=""50%"" style=""vertical-align: top; padding-left: 10px;"">
+                                                    <p style=""margin: 0 0 8px 0; color: #cbd5e1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;"">🏫 Top Local Schools</p>
+                                                    <div style=""color: #94a3b8; font-size: 13px; line-height: 1.5;"">
+                                                        <div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Stone Spring Elementary School</div><div style=""font-size: 11px; color: #64748b;"">Elementary • <span style=""color: #fbbf24; font-weight: 600;"">6/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Thomas Harrison Middle School</div><div style=""font-size: 11px; color: #64748b;"">Middle • <span style=""color: #fbbf24; font-weight: 600;"">5/10</span></div></div><div style=""margin-bottom: 6px;""><div style=""color: #e2e8f0; font-weight: 600;"">Harrisonburg High School</div><div style=""font-size: 11px; color: #64748b;"">High School • <span style=""color: #fbbf24; font-weight: 600;"">5/10</span></div></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    
+                    <!-- Bottom CTA Area -->
+                    <tr>
+                        <td style=""padding: 40px; text-align: center; background-color: rgba(96, 165, 250, 0.03); border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <h3 style=""margin: 0 0 20px 0; color: #ffffff; font-size: 20px; font-weight: 600;"">Ready to see them in person?</h3>
+                            <table align=""center"" cellpadding=""0"" cellspacing=""0"" border=""0"">
+                                <tr>
+                                    <td align=""center"" style=""border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);"">
+                                        <a href=""#"" target=""_blank"" style=""font-size: 16px; font-family: 'Inter', Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; display: inline-block; font-weight: 600;"">Schedule a Private Tour</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style=""background-color: #0f172a; padding: 30px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);"">
+                            <p style=""margin: 0 0 10px 0; color: #64748b; font-size: 13px; line-height: 1.5;"">
+                                This curated collection was prepared exclusively for <strong>Noah S. Taylor</strong>.<br>
+                                Pricing and availability are subject to change.
+                            </p>
+                            <p style=""margin: 20px 0 0 0; color: #475569; font-size: 12px;"">
+                                © 2026 NHS Home Match. All rights reserved.<br>
+                                <a href=""#"" style=""color: #64748b; text-decoration: underline;"">Unsubscribe</a> or manage your preferences.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+"
