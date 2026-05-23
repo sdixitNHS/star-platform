@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* ── NHS Earth-Tone Design Tokens ───────────────────────────────────────── */
+:root {
+  --gold:   #b8924a;
+  --brown:  #8a6f50;
+  --muted:  #9a8c7e;
+  --dark:   #2c2218;
+  --body:   #4a3f35;
+  --border: #d4c9bc;
+  --cream:  #faf8f5;
+  --app-bg: #f5f0eb;
+  --card:   #ffffff;
+  --serif:  'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:   'Inter', Helvetica, Arial, sans-serif;
+}
+
+html, body { font-family: var(--sans); background: var(--app-bg); color: var(--body); }
+
+/* ── Phase Indicator ─────────────────────────────────────────────────────── */
+.phase-container {
+  display: flex; justify-content: space-between;
+  margin: 20px 0 28px; padding: 20px 32px;
+  background: #fff; border-radius: 10px; border: 1px solid var(--border);
+}
+.phase { text-align: center; flex: 1; }
+.phase-number {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--app-bg); color: #c9b89a;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: var(--sans); font-weight: 700; font-size: 15px;
+  margin-bottom: 8px; border: 2px solid var(--border);
+}
+.phase.active .phase-number  { background: var(--gold); color: #fff; border-color: var(--gold); box-shadow: 0 0 0 5px rgba(184,146,74,.15); }
+.phase.completed .phase-number { background: var(--brown); color: #fff; border-color: var(--brown); }
+.phase-label { font-size: 11px; font-weight: 700; color: #c9b89a; letter-spacing: 1.2px; text-transform: uppercase; }
+.phase.active .phase-label, .phase.completed .phase-label { color: var(--body); }
+
+/* ── Scrollbar ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* ── Skeleton loading ────────────────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton-line {
+  background: linear-gradient(90deg, #ece8e1 25%, #f5f0eb 50%, #ece8e1 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+  border-radius: 4px;
+}
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* ── Spinner ─────────────────────────────────────────────────────────────── */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spinner {
+  width: 18px; height: 18px; flex-shrink: 0;
+  border: 2.5px solid #d4c9bc;
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+/* ── Micro-interactions ──────────────────────────────────────────────────── */
+.community-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(44,34,24,.12) !important;
+}
+.history-item:hover {
+  box-shadow: 0 4px 16px rgba(44,34,24,.08);
+}
+
+/* Input focus ring */
+input:focus, select:focus {
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 0 3px rgba(184,146,74,.12);
+  outline: none;
+}
+
+/* ── Mobile Responsiveness ───────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .builder-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .skeleton-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .builder-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-grid {
+    grid-template-columns: 1fr !important;
+  }
+  /* Compact top nav on mobile */
+  .topnav-tagline { display: none; }
+}
